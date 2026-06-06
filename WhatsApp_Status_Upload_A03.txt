@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WhatsApp Status Upload</title>
+</head>
+<body>
+
+<script>
+function uploadStatus(uploadSuccess) {
+    return new Promise((resolve, reject) => {
+        if (uploadSuccess) {
+            resolve("Image uploaded successfully to WhatsApp Status.");
+        } else {
+            reject("Image upload failed. Please try again.");
+        }
+    });
+}
+
+uploadStatus(true)
+    .then(message => {
+        console.log(message);
+    })
+    .catch(error => {
+        console.log(error);
+    })
+    .finally(() => {
+        console.log("Upload process completed.");
+    });
+</script>
+
+</body>
+</html>
